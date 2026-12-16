@@ -1,25 +1,36 @@
-# Oyelola Joel Oluwaseun — Data Analytics Portfolio
+# Oyelola Joel | Data Analytics Portfolio
 
-Data Analyst with 3+ years of hands-on experience turning raw data into clear, actionable insights — proficient in Excel, Google Sheets, Power BI, and SQL (PostgreSQL).
+Welcome to my Data Analytics Portfolio!
 
-📍 Lokoja, Nigeria  |  📧 oyelolajoel88@gmail.com  |  📱 +234 704 093 9226  |  🔗 [LinkedIn](https://www.linkedin.com/in/oyelola-joel-1276b6338/)
+I'm a Data Analyst building practical projects focused on data cleaning, exploration, analysis, visualization and reporting.
 
----
+I use tools such as Excel, SQL, Power BI and Python to transform raw data into meaningful insights.
 
-## Projects
+## 🛠️ Tools & Technologies
 
-| # | Project | Summary | Tools |
-|---|---------|---------|-------|
-| 01 | [TradeZone E-Commerce Data Analysis](./01-tradezone-ecommerce) | Cleaned a relational database and wrote 8 SQL queries on retention, seller performance, and product trends | PostgreSQL, Supabase, SQL |
-| 02 | [Northwind Traders Sales Dashboard](./02-northwind-sales-dashboard) | Built a 3-page interactive Excel dashboard with dynamic filters | Microsoft Excel |
-| 03 | [Palladium Bank Data Model](./03-palladium-bank-data-model) | Designed a star schema for 18 months of bank transaction data | PostgreSQL, SQL, data modelling |
-| 04 | [Nigeria 2026 Federal Budget Investigation](./04-nigeria-2026-budget) | Analyzed federal budget data and built visualizations for public accountability reporting | Excel, data visualization |
-| 05 | [URPN Attendance & KPI Dashboards](./05-urpn-attendance-dashboards) | Ongoing dashboards tracking attendance/engagement for 100+ members | Power BI, Google Sheets |
-| 06 | [Personal Projects (Self-Directed)](./06-self-projects) | UK Road Traffic Accident Dashboard + Monthly Sales Trend Analysis | Microsoft Excel |
-| 07 | [Oasis Infobyte Internship](./07-oasis-infobyte-internship) | 8 tasks across EDA, clustering, sentiment analysis, predictive modeling, and NLP | Python, scikit-learn |
+- Microsoft Excel
+- SQL (PostgreSQL)
+- Power BI
+- Python (Pandas, NumPy)
+- Google Sheets
+- Supabase
 
----
+## 📊 My Projects
 
-## Contact
+| Project | Description | Tools |
+|---|---|---|
+| [TradeZone E-commerce Analysis](01-tradezone-ecommerce) | Database cleaning and SQL analysis of customer retention, seller performance and product trends. | SQL, PostgreSQL, Supabase |
+| [Northwind Sales Dashboard](02-northwind-sales-dashboard) | Interactive sales dashboard with dynamic filters. | Excel |
+| [Palladium Bank Data Model](03-palladium-bank-data-model) | Designed a star schema for banking transaction data. | SQL, PostgreSQL |
+| [Nigeria 2026 Federal Budget](04-nigeria-2026-budget) | Analysis and visualization of Nigeria's federal budget. | Excel |
+| [URPN Attendance Dashboards](05-urpn-attendance-dashboards) | Attendance and engagement tracking dashboards. | Power BI, Google Sheets |
+| [Personal Projects](06-self-projects) | Independent data analysis and dashboard projects. | Excel |
+| [Oasis Infobyte Internship](07-oasis-infobyte-internship) | Practical tasks covering data analysis and machine learning. | Python |
+| [Adult Census Data Cleaning](https://github.com/Joel-123-oye/adult-census-data-cleaning) | Cleaned and validated the Adult Census Income dataset, addressing missing values, duplicates and data inconsistencies. | Python, Pandas, NumPy |
 
-Open to remote Data Analyst roles. Reach me at **oyelolajoel88@gmail.com** or **+234 704 093 9226**.
+## 📬 Contact
+
+- Email: oyelolajoel88@gmail.com
+- GitHub: [Joel-123-oye](https://github.com/Joel-123-oye)
+
+Thanks for visiting my portfolio!
