@@ -26,7 +26,7 @@ I use tools such as Excel, SQL, Power BI and Python to transform raw data into m
 | [URPN Attendance Dashboards](05-urpn-attendance-dashboards) | Attendance and engagement tracking dashboards. | Power BI, Google Sheets |
 | [Personal Projects](06-self-projects) | Independent data analysis and dashboard projects. | Excel |
 | [Oasis Infobyte Internship](07-oasis-infobyte-internship) | Practical tasks covering data analysis and machine learning. | Python |
-| [Adult Census Data Cleaning](https://github.com/Joel-123-oye/adult-census-data-cleaning) | Cleaned and validated the Adult Census Income dataset, addressing missing values, duplicates and data inconsistencies. | Python, Pandas, NumPy |
+||[Adult Census Data Cleaning](https://github.com/Joel-123-oye/adult-census-data-cleaning) | Cleaned and explored the Adult Census Income dataset. | Python, Pandas, NumPy | | Cleaned and validated the Adult Census Income dataset, addressing missing values, duplicates and data inconsistencies. | Python, Pandas, NumPy |
 
 ## 📬 Contact
 
