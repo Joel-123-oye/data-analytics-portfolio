@@ -16,12 +16,16 @@ Northwind Traders needed a way for non-technical stakeholders to explore sales p
 Microsoft Excel (pivot tables, charts, dynamic filters)
 
 ## Screenshot
-_Add a screenshot of the dashboard here, e.g._
-`
+## Dashboard Preview
 
-![dashboard](screenshot.png)
+### Dashboard 1
+![Northwind Dashboard 1](northwind-dashboard-1.png)
 
-`
+### Dashboard 2
+![Northwind Dashboard 2](northwind-dashboard-2.png)
+
+### Dashboard 3
+![Northwind Dashboard 3](northwind-dashboard-3.png)
 
 ## Files
 Add your `.xlsx` file to this folder and link it here.
