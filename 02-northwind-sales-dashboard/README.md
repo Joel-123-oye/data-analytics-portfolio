@@ -29,5 +29,4 @@ Microsoft Excel (pivot tables, charts, dynamic filters)
 ## Files
 ## Project Files
 
-- [Download Northwind Sales Dashboard (.xlsx)]
-Northwind_Dashboard (1)
+- [Download Northwind Sales Dashboard](./Northwind_Dashboard.xlsx)
